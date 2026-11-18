@@ -37,3 +37,10 @@ while True:
             file.write(f"{site}:{pwd}\n")
 
         print("Saved...")
+
+    elif choice == "2":
+        if not passwords:
+            print("No data")
+        else:
+            for site, pwd in passwords.items():
+                print(site,":",pwd)
