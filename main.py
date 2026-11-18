@@ -40,7 +40,18 @@ while True:
 
     elif choice == "2":
         if not passwords:
-            print("No data")
+            print("No Data")
         else:
             for site, pwd in passwords.items():
                 print(site,":",pwd)
+
+    
+    elif choice == "3":
+        print ("Generated Password", generate_password())
+
+    elif choice == "4":
+        print ("Exiting.....")
+        break
+
+    else:
+        print("In-valid Input")
