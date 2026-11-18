@@ -24,3 +24,16 @@ while True:
     print("2. View All Password")
     print("3. Generate Password")
     print("4. Exit...")
+
+    choice = input ("Enter Your Choice: ")
+
+    if choice == "1":
+        site = input("Enter Website: ")
+        pwd = input ("Enter Password: ")
+
+        passwords[site] = pwd
+
+        with open("passwords.txt","a") as file:
+            file.write(f"{site}:{pwd}\n")
+
+        print("Saved...")
