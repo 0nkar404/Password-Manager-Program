@@ -1,0 +1,39 @@
+# Password Manager Program
+
+### Concepts Used
+1. **Dictionary** – Store website names and passwords as key-value pairs.
+2. **Loops** – Display the menu and allow users to perform multiple operations.
+3. **Conditional Statements** – Handle user choices and validate inputs.
+4. **Random Module** – Generate strong, random passwords.
+5. **File Handling** – Save and retrieve passwords from a text file.
+
+### Project Functionality
+- Add a new website and its password.
+- View all saved website credentials.
+- Generate random passwords.
+- Save passwords permanently in a file.
+- Exit the program.
+
+### Data Format
+- **Website:** Website name or URL
+- **Password:** Corresponding password
+
+### File Name
+`passwords.txt`
+
+### Objective
+To develop a basic password manager using Python and understand how Python concepts are applied in a real-world application.
+
+Objective :-
+
+~Implement file handling to store and retrieve passwords.
+~Use Python's random module to generate secure passwords.
+~Apply dictionaries to organize website credentials.
+~Use loops and conditional statements to manage user operations.
+~Build a real-world application using core Python concepts.
+
+
+
+
+
+
